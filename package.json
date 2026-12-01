@@ -1,0 +1,13 @@
+{
+  "name": "nook-desktop",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Nook \u2014 Personal Web Library Desktop App for Windows 10/11",
+  "scripts": {
+    "tauri": "tauri",
+    "build": "tauri build"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2.5.0"
+  }
+}
